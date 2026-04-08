@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ComfyUI output / temp
+output/
+temp/
+*.tmp
+
+# Development files
+节点设计方案/
+日志.txt
+_copy_file.py
+do_copy.js
+do_copy.vbs
+
+# Models / checkpoints (large files)
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+
+# Logs
+*.log
+
+# Test
+.pytest_cache/
+.coverage
+htmlcov/
